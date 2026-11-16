@@ -57,7 +57,7 @@
   }
  },
  "meta": {
-  "updated": "2026-11-09T12:52Z"
+  "updated": "2026-11-16T12:45Z"
  },
  "openrouter": {
   "deepseek/deepseek-r1-0528": {
@@ -77,16 +77,16 @@
   "google/gemma-3-27b-it": {
    "cachedUsd": 0.04,
    "inputUsd": 0.08,
-   "outputUsd": 0.45
+   "outputUsd": 0.35
   },
   "meta-llama/llama-3.1-8b-instruct": {
    "inputUsd": 0.02,
    "outputUsd": 0.04
   },
   "meta-llama/llama-3.3-70b-instruct": {
-   "cachedUsd": 0.295,
-   "inputUsd": 0.59,
-   "outputUsd": 0.79
+   "cachedUsd": 0.71,
+   "inputUsd": 0.71,
+   "outputUsd": 0.71
   },
   "meta-llama/llama-4-maverick": {
    "cachedUsd": 0.17,
@@ -120,9 +120,9 @@
    "outputUsd": 0.6
   },
   "openai/gpt-oss-20b": {
-   "cachedUsd": 0.009,
-   "inputUsd": 0.018,
-   "outputUsd": 0.09
+   "cachedUsd": 0.0375,
+   "inputUsd": 0.075,
+   "outputUsd": 0.3
   },
   "qwen/qwen3-235b-a22b-2507": {
    "cachedUsd": 0.05,
@@ -148,9 +148,9 @@
    "outputUsd": 0.6
   },
   "z-ai/glm-4.5-air": {
-   "cachedUsd": 0.03,
-   "inputUsd": 0.2,
-   "outputUsd": 1.1
+   "cachedUsd": 0.025,
+   "inputUsd": 0.13,
+   "outputUsd": 0.85
   },
   "z-ai/glm-4.6": {
    "cachedUsd": 0.1,
@@ -160,15 +160,6 @@
  },
  "stores": {
   "Gamegaraj": {
-   "cpu5500": {
-    "date": "09.11.2026",
-    "name": "AMD Ryzen 5 5500 3.6GHz - 4.2GHz 19MB AM4 65W Tray İşlemci",
-    "price": 5000,
-    "source": "otomatik",
-    "stock": "stokta",
-    "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/amd-ryzen-5-5500-36ghz-42ghz-19mb-am4-65w-tray/"
-   },
    "cpu7500f": {
     "date": "09.11.2026",
     "name": "AMD Ryzen 5 7500F  3.7GHz- 5.0GHz 32MB AM5 65W Tray İşlemci",
@@ -188,45 +179,45 @@
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/amd-ryzen-7-9700x-tray/"
    },
    "gpu5060ti": {
-    "date": "09.11.2026",
+    "date": "16.11.2026",
     "name": "Inno3D RTX5060Ti Twin X2 16GB GDDR7 128bit Ekran Kartı",
-    "price": 46692,
+    "price": 50225,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/inno3d-rtx5060ti-twin-x2-16gb-gddr7-128bit-ekran-karti/"
    },
    "gpu5070": {
-    "date": "09.11.2026",
+    "date": "16.11.2026",
     "name": "Palit RTX5070 INFINITY 3 12GB GDDR7 192bit Ekran Kartı",
-    "price": 50874,
+    "price": 54976,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5070-infinity-3-12gb-gddr7-192bit-ekran-karti/"
    },
    "gpu5070ti": {
-    "date": "09.11.2026",
+    "date": "16.11.2026",
     "name": "Palit RTX5070Ti GAMINGPRO-S 16GB GDDR7 256Bit Ekran Kartı",
-    "price": 71781,
+    "price": 82464,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5070ti-gamingpro-s-16gb-gddr7-256bit-ekran-karti/"
    },
    "gpu5080": {
-    "date": "09.11.2026",
+    "date": "16.11.2026",
     "name": "Palit RTX5080 GAMINGPRO OC 16GB 256Bit GDDR7 Ekran Kartı",
-    "price": 90597,
+    "price": 109953,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5080-gamingpro-oc-16gb-256bit-gddr7-ekran-karti/"
    },
    "gpu9060": {
-    "date": "09.11.2026",
+    "date": "16.11.2026",
     "name": "PowerColor Reaper RX9060XT 16G-A 16GB 128Bit GDDR6 Ekran Kartı",
-    "price": 40420,
+    "price": 45135,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
@@ -323,13 +314,13 @@
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/twinmos-voltx-rgb-64gb-2x32-6000mhz-cl36-ddr5-masaustu-bilgisayar-ram/"
    },
    "ssd1": {
-    "date": "09.11.2026",
-    "name": "TwinMOS XTREME 1TB 7500-6800MB/s M.2 SSD NV1TBG42280 Soğutuculu",
-    "price": 8822,
+    "date": "16.11.2026",
+    "name": "MSI SPATIUM M450 1TB 3400-2400MB/s M.2 SSD",
+    "price": 8146,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/twinmos-xtreme-1tb-7500-6800mbs-m2-ssd-nv1tbg42280/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/msi-spatium-m450-1tb-3400-2400mbs-m2-ssd/"
    },
    "ssd2": {
     "date": "09.11.2026",
@@ -360,19 +351,10 @@
     "store": "Gaming.gen.tr",
     "url": "https://www.gaming.gen.tr/urun/736054/asus-dual-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/"
    },
-   "gpu5070ti": {
-    "date": "01.11.2026",
-    "name": "MSI GeForce RTX 5070 Ti 16G SHADOW 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
-    "price": 97899,
-    "source": "otomatik",
-    "stock": "stokta",
-    "store": "Gaming.gen.tr",
-    "url": "https://www.gaming.gen.tr/urun/569391/msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
-   },
    "gpu5080": {
-    "date": "01.11.2026",
+    "date": "16.11.2026",
     "name": "ASUS PRIME GeForce RTX 5080 OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
-    "price": 133999,
+    "price": 154999,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gaming.gen.tr",
@@ -433,13 +415,13 @@
     "url": "https://www.gaming.gen.tr/urun/647418/klevv-urbane-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-beyaz-ram-kd5agua80-64a320m-2-yil-birebir-degisim-garantili/"
    },
    "ram64": {
-    "date": "01.11.2026",
-    "name": "Crucial Pro 64GB (2x32GB) 5600MHz CL46 INTEL XMP 3.0 – AMD EXPO DDR5 Ram (CP2K32G56C46U5)",
-    "price": 53599,
+    "date": "16.11.2026",
+    "name": "KLEVV Cras V RGB 64GB (2x32GB) 6400MHz CL32 INTEL XMP 3.0 – AMD EXPO DDR5 Heatsink Obsidian Black Ram (KD5BGUA80-64A320G) – 2 Yıl Birebir Değişim Garantili",
+    "price": 71999,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gaming.gen.tr",
-    "url": "https://www.gaming.gen.tr/urun/957260/crucial-pro-64gb-2x32gb-5600mhz-cl46-intel-xmp-3-0-amd-expo-ddr5-ram-cp2k32g56c46u5/"
+    "url": "https://www.gaming.gen.tr/urun/584718/klevv-cras-v-rgb-64gb-2x32gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-obsidian-black-ram-kd5bgua80-64a320g-2-yil-birebir-degisim-garantili/"
    },
    "ssd1": {
     "date": "01.11.2026",
@@ -462,8 +444,8 @@
   }
  },
  "usdTry": {
-  "date": "09.11.2026",
+  "date": "16.11.2026",
   "source": "TCMB döviz satış",
-  "value": 50.178
+  "value": 50.3942
  }
 }

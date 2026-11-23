@@ -57,13 +57,12 @@
   }
  },
  "meta": {
-  "updated": "2026-11-16T12:45Z"
+  "updated": "2026-11-23T14:37Z"
  },
  "openrouter": {
   "deepseek/deepseek-r1-0528": {
-   "cachedUsd": 0.35,
-   "inputUsd": 0.5,
-   "outputUsd": 2.15
+   "inputUsd": 0.571,
+   "outputUsd": 2.286
   },
   "deepseek/deepseek-v3.2": {
    "cachedUsd": 0.13,
@@ -75,9 +74,8 @@
    "outputUsd": 0.15
   },
   "google/gemma-3-27b-it": {
-   "cachedUsd": 0.04,
    "inputUsd": 0.08,
-   "outputUsd": 0.35
+   "outputUsd": 0.16
   },
   "meta-llama/llama-3.1-8b-instruct": {
    "inputUsd": 0.02,
@@ -106,23 +104,22 @@
    "outputUsd": 0.03
   },
   "mistralai/mistral-small-3.2-24b-instruct": {
-   "cachedUsd": 0.01,
-   "inputUsd": 0.1,
-   "outputUsd": 0.3
+   "inputUsd": 0.075,
+   "outputUsd": 0.2
   },
   "moonshotai/kimi-k2-0905": {
    "inputUsd": 0.6,
    "outputUsd": 2.5
   },
   "openai/gpt-oss-120b": {
-   "cachedUsd": 0.075,
-   "inputUsd": 0.15,
-   "outputUsd": 0.6
+   "cachedUsd": 0.05,
+   "inputUsd": 0.05,
+   "outputUsd": 0.25
   },
   "openai/gpt-oss-20b": {
-   "cachedUsd": 0.0375,
-   "inputUsd": 0.075,
-   "outputUsd": 0.3
+   "cachedUsd": 0.03,
+   "inputUsd": 0.03,
+   "outputUsd": 0.13
   },
   "qwen/qwen3-235b-a22b-2507": {
    "cachedUsd": 0.05,
@@ -144,8 +141,8 @@
    "outputUsd": 1.0
   },
   "qwen/qwen3-coder-30b-a3b-instruct": {
-   "inputUsd": 0.15,
-   "outputUsd": 0.6
+   "inputUsd": 0.07,
+   "outputUsd": 0.28
   },
   "z-ai/glm-4.5-air": {
    "cachedUsd": 0.025,
@@ -160,23 +157,23 @@
  },
  "stores": {
   "Gamegaraj": {
-   "cpu7500f": {
-    "date": "09.11.2026",
-    "name": "AMD Ryzen 5 7500F  3.7GHz- 5.0GHz 32MB AM5 65W Tray İşlemci",
-    "price": 8350,
+   "cpu5500": {
+    "date": "23.11.2026",
+    "name": "AMD Ryzen 5 5500 3.6GHz - 4.2GHz 19MB AM4 65W Tray İşlemci",
+    "price": 5000,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-bilesenleri/amd-ryzen-5-7500f-37ghz-50ghz-32mb-am5-65w-tray/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/amd-ryzen-5-5500-36ghz-42ghz-19mb-am4-65w-tray/"
    },
-   "cpu9700x": {
-    "date": "09.11.2026",
-    "name": "AMD Ryzen 7 9700X 3.8GHz - 5.5GHz 40MB AM5 65W Tray İşlemci",
-    "price": 17170,
+   "cpu7500f": {
+    "date": "23.11.2026",
+    "name": "AMD Ryzen 5 7500F  3.7GHz- 5.0GHz 32MB AM5 65W MPK İşlemci",
+    "price": 9160,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/amd-ryzen-7-9700x-tray/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/amd-ryzen-5-7500f-37ghz-50ghz-32mb-am5-65w-mpk/"
    },
    "gpu5060ti": {
     "date": "16.11.2026",
@@ -213,6 +210,15 @@
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5080-gamingpro-oc-16gb-256bit-gddr7-ekran-karti/"
+   },
+   "gpu5090": {
+    "date": "23.11.2026",
+    "name": "Palit RTX5090 GAMEROCK OC 32GB GDDR7 512Bit Ekran Kartı",
+    "price": 461530,
+    "source": "otomatik",
+    "stock": "stokta",
+    "store": "Gamegaraj",
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5090-gamerock-oc-32gb-gddr7-512bit-ekran-karti/"
    },
    "gpu9060": {
     "date": "16.11.2026",
@@ -323,13 +329,13 @@
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/msi-spatium-m450-1tb-3400-2400mbs-m2-ssd/"
    },
    "ssd2": {
-    "date": "09.11.2026",
-    "name": "CUSU CV5000 2TB 5200/4700MBs M.2 SSD",
-    "price": 14485,
+    "date": "23.11.2026",
+    "name": "TwinMOS CoreX Pro 2TB 14000-10000MB/s M.2 SSD",
+    "price": 27149,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/cusu-cv5000-2tb-52004700mbs-m2-ssd/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/twinmos-corex-pro-2tb-14000-10000mbs-m2-ssd/"
    }
   },
   "Gaming.gen.tr": {
@@ -351,6 +357,15 @@
     "store": "Gaming.gen.tr",
     "url": "https://www.gaming.gen.tr/urun/736054/asus-dual-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/"
    },
+   "gpu5070ti": {
+    "date": "23.11.2026",
+    "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
+    "price": 99999,
+    "source": "otomatik",
+    "stock": "stokta",
+    "store": "Gaming.gen.tr",
+    "url": "https://www.gaming.gen.tr/urun/569413/msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
+   },
    "gpu5080": {
     "date": "16.11.2026",
     "name": "ASUS PRIME GeForce RTX 5080 OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
@@ -369,10 +384,19 @@
     "store": "Gaming.gen.tr",
     "url": "https://www.gaming.gen.tr/urun/569437/msi-geforce-rtx-5090-32g-gaming-trio-oc-32gb-gddr7-512-bit-dlss-4-ekran-karti/"
    },
+   "gpu9060": {
+    "date": "23.11.2026",
+    "name": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6 128 Bit Ekran Kartı",
+    "price": 62499,
+    "source": "otomatik",
+    "stock": "stokta",
+    "store": "Gaming.gen.tr",
+    "url": "https://www.gaming.gen.tr/urun/798732/asus-dual-radeon-rx-9060-xt-16gb-gddr6-128-bit-ekran-karti/"
+   },
    "gpu9070xt": {
-    "date": "01.11.2026",
+    "date": "23.11.2026",
     "name": "ASUS PRIME Radeon RX 9070 XT OC 16GB GDDR6 256 Bit Ekran Kartı",
-    "price": 79399,
+    "price": 84499,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gaming.gen.tr",
@@ -405,6 +429,15 @@
     "store": "Gaming.gen.tr",
     "url": "https://www.gaming.gen.tr/urun/851228/endorfy-supremo-fm6-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-ey7a012/"
    },
+   "ram128": {
+    "date": "23.11.2026",
+    "name": "Corsair Vengeance RGB 128GB (2x64GB) 6000MHz CL40 Intel XMP DDR5 RAM (CMH128GX5M2D6000C40)",
+    "price": 199999,
+    "source": "otomatik",
+    "stock": "stokta",
+    "store": "Gaming.gen.tr",
+    "url": "https://www.gaming.gen.tr/urun/1009535/corsair-vengeance-rgb-128gb-2x64gb-6000mhz-cl40-intel-xmp-ddr5-ram-cmh128gx5m2d6000c40/"
+   },
    "ram32": {
     "date": "09.11.2026",
     "name": "KLEVV Urbane V RGB 32GB (2x16GB) 6400MHz CL32 INTEL XMP 3.0 – AMD EXPO DDR5 Heatsink Beyaz Ram (KD5AGUA80-64A320M) – 2 Yıl Birebir Değişim Garantili",
@@ -415,22 +448,22 @@
     "url": "https://www.gaming.gen.tr/urun/647418/klevv-urbane-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-beyaz-ram-kd5agua80-64a320m-2-yil-birebir-degisim-garantili/"
    },
    "ram64": {
-    "date": "16.11.2026",
-    "name": "KLEVV Cras V RGB 64GB (2x32GB) 6400MHz CL32 INTEL XMP 3.0 – AMD EXPO DDR5 Heatsink Obsidian Black Ram (KD5BGUA80-64A320G) – 2 Yıl Birebir Değişim Garantili",
-    "price": 71999,
+    "date": "23.11.2026",
+    "name": "KLEVV CRAS V RGB 64GB (2x32GB) 6000MHz CL30 INTEL XMP 3.0 – AMD EXPO DDR5 Brilliant White Ram (KD5BGUA80-60A300J) – 2 Yıl Birebir Değişim Garantili",
+    "price": 76999,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gaming.gen.tr",
-    "url": "https://www.gaming.gen.tr/urun/584718/klevv-cras-v-rgb-64gb-2x32gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-obsidian-black-ram-kd5bgua80-64a320g-2-yil-birebir-degisim-garantili/"
+    "url": "https://www.gaming.gen.tr/urun/914984/klevv-cras-v-rgb-64gb-2x32gb-6000mhz-cl30-intel-xmp-3-0-amd-expo-ddr5-brilliant-white-ram-kd5bgua80-60a300j-2-yil-birebir-degisim-garantili/"
    },
    "ssd1": {
-    "date": "01.11.2026",
-    "name": "WD Green SN3000 1TB NVMe PCIe Gen4 x4 Okuma 5000MB – 4200MB M.2 SSD (WDS100T4G0E)",
-    "price": 8799,
+    "date": "23.11.2026",
+    "name": "KLEVV CRAS 910G 1TB NVMe PCIe Gen4 x4 Okuma 5000MB – Yazma 4800MB NVMe M.2 SSD (K01TBM2SP0-10G) – 2 Yıl Birebir Değişim Garantili",
+    "price": 8999,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gaming.gen.tr",
-    "url": "https://www.gaming.gen.tr/urun/871607/wd-green-sn3000-1tb-nvme-pcie-gen4-x4-okuma-5000mb-4200mb-m-2-ssd-wds100t4g0e/"
+    "url": "https://www.gaming.gen.tr/urun/977280/klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-4800mb-nvme-m-2-ssd-k01tbm2sp0-10g-2-yil-birebir-degisim-garantili/"
    },
    "ssd2": {
     "date": "01.11.2026",
@@ -444,8 +477,8 @@
   }
  },
  "usdTry": {
-  "date": "16.11.2026",
+  "date": "23.11.2026",
   "source": "TCMB döviz satış",
-  "value": 50.3942
+  "value": 50.6026
  }
 }

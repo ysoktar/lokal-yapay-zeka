@@ -57,12 +57,12 @@
   }
  },
  "meta": {
-  "updated": "2026-11-23T14:37Z"
+  "updated": "2026-11-30T15:25Z"
  },
  "openrouter": {
   "deepseek/deepseek-r1-0528": {
-   "inputUsd": 0.571,
-   "outputUsd": 2.286
+   "inputUsd": 0.5,
+   "outputUsd": 2.18
   },
   "deepseek/deepseek-v3.2": {
    "cachedUsd": 0.13,
@@ -78,13 +78,14 @@
    "outputUsd": 0.16
   },
   "meta-llama/llama-3.1-8b-instruct": {
-   "inputUsd": 0.02,
-   "outputUsd": 0.04
+   "cachedUsd": 0.025,
+   "inputUsd": 0.05,
+   "outputUsd": 0.08
   },
   "meta-llama/llama-3.3-70b-instruct": {
-   "cachedUsd": 0.71,
-   "inputUsd": 0.71,
-   "outputUsd": 0.71
+   "cachedUsd": 0.295,
+   "inputUsd": 0.59,
+   "outputUsd": 0.79
   },
   "meta-llama/llama-4-maverick": {
    "cachedUsd": 0.17,
@@ -117,9 +118,9 @@
    "outputUsd": 0.25
   },
   "openai/gpt-oss-20b": {
-   "cachedUsd": 0.03,
-   "inputUsd": 0.03,
-   "outputUsd": 0.13
+   "cachedUsd": 0.0375,
+   "inputUsd": 0.075,
+   "outputUsd": 0.3
   },
   "qwen/qwen3-235b-a22b-2507": {
    "cachedUsd": 0.05,
@@ -145,9 +146,9 @@
    "outputUsd": 0.28
   },
   "z-ai/glm-4.5-air": {
-   "cachedUsd": 0.025,
-   "inputUsd": 0.13,
-   "outputUsd": 0.85
+   "cachedUsd": 0.03,
+   "inputUsd": 0.2,
+   "outputUsd": 1.1
   },
   "z-ai/glm-4.6": {
    "cachedUsd": 0.1,
@@ -230,13 +231,13 @@
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/powercolor-reaper-rx9060xt-16g-a-16gb-128bit-gddr6-ekran-karti/"
    },
    "gpu9070xt": {
-    "date": "09.11.2026",
-    "name": "Asrock Radeon RX 9070 XT Steel Legend 16GB GDDR6 256bit Ekran Kartı",
-    "price": 56999,
+    "date": "30.11.2026",
+    "name": "PowerColor Reaper RX9070XT 16G-A 16GB 256Bit GDDR6 Ekran Kartı",
+    "price": 64139,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asrock-radeon-rx-9070-xt-steel-legend-16gb-gddr6-256-bit-ekran-karti/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/powercolor-reaper-rx9070xt-16g-a-16gb-256bit-gddr6-ekran-karti/"
    },
    "moboA520": {
     "date": "09.11.2026",
@@ -283,15 +284,6 @@
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/aigo-gp750-750w-80bronze-guc-kaynagikutusuz/"
    },
-   "psu850": {
-    "date": "09.11.2026",
-    "name": "Cooler Master MWE V3 850W 80+ Gold Full Modüler, PCIe Gen 5.0, ATX 3.1 Güç Kaynağı",
-    "price": 8077,
-    "source": "otomatik",
-    "stock": "stokta",
-    "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/cooler-master-mwe-v3-850w-80-gold-full-moduler-pciegen50-atx31-guc-kaynagi/"
-   },
    "ram128": {
     "date": "09.11.2026",
     "name": "Crucial Pro 128GB (2x64) 5600MHz CL46 DDR5 Masaüstü Bilgisayar RAM",
@@ -327,15 +319,6 @@
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/msi-spatium-m450-1tb-3400-2400mbs-m2-ssd/"
-   },
-   "ssd2": {
-    "date": "23.11.2026",
-    "name": "TwinMOS CoreX Pro 2TB 14000-10000MB/s M.2 SSD",
-    "price": 27149,
-    "source": "otomatik",
-    "stock": "stokta",
-    "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/twinmos-corex-pro-2tb-14000-10000mbs-m2-ssd/"
    }
   },
   "Gaming.gen.tr": {
@@ -420,15 +403,6 @@
     "store": "Gaming.gen.tr",
     "url": "https://www.gaming.gen.tr/urun/867492/enermax-platimax-ii-1200df-1200w-80-platinum-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-eps1200p-npx-2-yil-birebir-degisim-garantili/"
    },
-   "psu850": {
-    "date": "09.11.2026",
-    "name": "Endorfy Supremo FM6 850W 80+ Gold PCIe 5.1 Full Modüler ATX 3.1 Güç Kaynağı (EY7A012)",
-    "price": 4999,
-    "source": "otomatik",
-    "stock": "stokta",
-    "store": "Gaming.gen.tr",
-    "url": "https://www.gaming.gen.tr/urun/851228/endorfy-supremo-fm6-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-ey7a012/"
-   },
    "ram128": {
     "date": "23.11.2026",
     "name": "Corsair Vengeance RGB 128GB (2x64GB) 6000MHz CL40 Intel XMP DDR5 RAM (CMH128GX5M2D6000C40)",
@@ -457,13 +431,13 @@
     "url": "https://www.gaming.gen.tr/urun/914984/klevv-cras-v-rgb-64gb-2x32gb-6000mhz-cl30-intel-xmp-3-0-amd-expo-ddr5-brilliant-white-ram-kd5bgua80-60a300j-2-yil-birebir-degisim-garantili/"
    },
    "ssd1": {
-    "date": "23.11.2026",
-    "name": "KLEVV CRAS 910G 1TB NVMe PCIe Gen4 x4 Okuma 5000MB – Yazma 4800MB NVMe M.2 SSD (K01TBM2SP0-10G) – 2 Yıl Birebir Değişim Garantili",
-    "price": 8999,
+    "date": "30.11.2026",
+    "name": "Lexar LNM610 PRO 1TB NVMe PCIe Gen3 x4 Okuma 3300MB – Yazma 2600MB M.2 SSD (LNM610P001T-RNNNG)",
+    "price": 8181,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gaming.gen.tr",
-    "url": "https://www.gaming.gen.tr/urun/977280/klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-4800mb-nvme-m-2-ssd-k01tbm2sp0-10g-2-yil-birebir-degisim-garantili/"
+    "url": "https://www.gaming.gen.tr/urun/479124/lexar-lnm610-pro-1tb-nvme-pcie-gen3-x4-okuma-3300mb-yazma-2600mb-m-2-ssd-lnm610p001t-rnnng/"
    },
    "ssd2": {
     "date": "01.11.2026",
@@ -477,8 +451,8 @@
   }
  },
  "usdTry": {
-  "date": "23.11.2026",
+  "date": "30.11.2026",
   "source": "TCMB döviz satış",
-  "value": 50.6026
+  "value": 50.8109
  }
 }

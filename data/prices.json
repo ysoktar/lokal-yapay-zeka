@@ -57,17 +57,18 @@
   }
  },
  "meta": {
-  "updated": "2026-11-30T15:25Z"
+  "updated": "2026-12-07T15:16Z"
  },
  "openrouter": {
   "deepseek/deepseek-r1-0528": {
+   "cachedUsd": 0.35,
    "inputUsd": 0.5,
-   "outputUsd": 2.18
+   "outputUsd": 2.15
   },
   "deepseek/deepseek-v3.2": {
-   "cachedUsd": 0.13,
-   "inputUsd": 0.26,
-   "outputUsd": 0.38
+   "cachedUsd": 0.028,
+   "inputUsd": 0.28,
+   "outputUsd": 0.42
   },
   "google/gemma-3-12b-it": {
    "inputUsd": 0.05,
@@ -108,19 +109,14 @@
    "inputUsd": 0.075,
    "outputUsd": 0.2
   },
-  "moonshotai/kimi-k2-0905": {
-   "inputUsd": 0.6,
-   "outputUsd": 2.5
-  },
   "openai/gpt-oss-120b": {
-   "cachedUsd": 0.05,
-   "inputUsd": 0.05,
-   "outputUsd": 0.25
+   "inputUsd": 0.09,
+   "outputUsd": 0.36
   },
   "openai/gpt-oss-20b": {
-   "cachedUsd": 0.0375,
-   "inputUsd": 0.075,
-   "outputUsd": 0.3
+   "cachedUsd": 0.03,
+   "inputUsd": 0.03,
+   "outputUsd": 0.13
   },
   "qwen/qwen3-235b-a22b-2507": {
    "cachedUsd": 0.05,
@@ -159,162 +155,144 @@
  "stores": {
   "Gamegaraj": {
    "cpu5500": {
-    "date": "23.11.2026",
+    "date": "07.12.2026",
     "name": "AMD Ryzen 5 5500 3.6GHz - 4.2GHz 19MB AM4 65W Tray İşlemci",
-    "price": 5000,
+    "price": 5098,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/amd-ryzen-5-5500-36ghz-42ghz-19mb-am4-65w-tray/"
    },
    "cpu7500f": {
-    "date": "23.11.2026",
+    "date": "07.12.2026",
     "name": "AMD Ryzen 5 7500F  3.7GHz- 5.0GHz 32MB AM5 65W MPK İşlemci",
-    "price": 9160,
+    "price": 9342,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/amd-ryzen-5-7500f-37ghz-50ghz-32mb-am5-65w-mpk/"
    },
    "gpu5060ti": {
-    "date": "16.11.2026",
+    "date": "07.12.2026",
     "name": "Inno3D RTX5060Ti Twin X2 16GB GDDR7 128bit Ekran Kartı",
-    "price": 50225,
+    "price": 51220,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/inno3d-rtx5060ti-twin-x2-16gb-gddr7-128bit-ekran-karti/"
    },
    "gpu5070": {
-    "date": "16.11.2026",
+    "date": "07.12.2026",
     "name": "Palit RTX5070 INFINITY 3 12GB GDDR7 192bit Ekran Kartı",
-    "price": 54976,
+    "price": 56065,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5070-infinity-3-12gb-gddr7-192bit-ekran-karti/"
    },
    "gpu5070ti": {
-    "date": "16.11.2026",
+    "date": "07.12.2026",
     "name": "Palit RTX5070Ti GAMINGPRO-S 16GB GDDR7 256Bit Ekran Kartı",
-    "price": 82464,
+    "price": 84097,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5070ti-gamingpro-s-16gb-gddr7-256bit-ekran-karti/"
    },
    "gpu5080": {
-    "date": "16.11.2026",
+    "date": "07.12.2026",
     "name": "Palit RTX5080 GAMINGPRO OC 16GB 256Bit GDDR7 Ekran Kartı",
-    "price": 109953,
+    "price": 112130,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5080-gamingpro-oc-16gb-256bit-gddr7-ekran-karti/"
    },
    "gpu5090": {
-    "date": "23.11.2026",
+    "date": "07.12.2026",
     "name": "Palit RTX5090 GAMEROCK OC 32GB GDDR7 512Bit Ekran Kartı",
-    "price": 461530,
+    "price": 470669,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5090-gamerock-oc-32gb-gddr7-512bit-ekran-karti/"
    },
    "gpu9060": {
-    "date": "16.11.2026",
+    "date": "07.12.2026",
     "name": "PowerColor Reaper RX9060XT 16G-A 16GB 128Bit GDDR6 Ekran Kartı",
-    "price": 45135,
+    "price": 46029,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/powercolor-reaper-rx9060xt-16g-a-16gb-128bit-gddr6-ekran-karti/"
    },
    "gpu9070xt": {
-    "date": "30.11.2026",
+    "date": "07.12.2026",
     "name": "PowerColor Reaper RX9070XT 16G-A 16GB 256Bit GDDR6 Ekran Kartı",
-    "price": 64139,
+    "price": 65409,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/powercolor-reaper-rx9070xt-16g-a-16gb-256bit-gddr6-ekran-karti/"
    },
    "moboA520": {
-    "date": "09.11.2026",
+    "date": "07.12.2026",
     "name": "Biostar A520MHP DDR4 4400MHz AM4 mATX Anakart",
-    "price": 2888,
+    "price": 2945,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/biostar-a520mhp-ddr4-4400mhz-am4-matx-anakart/"
    },
    "moboB650": {
-    "date": "09.11.2026",
+    "date": "07.12.2026",
     "name": "MSI PRO B650M-E AM5 DDR5 Micro ATX Anakart",
-    "price": 6060,
+    "price": 6180,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/msi-pro-b650m-e-am5-ddr5-micro-atx-anakart/"
    },
-   "psu1200": {
-    "date": "09.11.2026",
-    "name": "ASUS TUF Gaming 1200G 1200W 80+ Gold Full Modüler Güç Kaynağı",
-    "price": 15271,
-    "source": "otomatik",
-    "stock": "stokta",
-    "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asus-tuf-gaming-1200g-1200w-80-gold-full-moduler-guc-kaynagi/"
-   },
-   "psu1300": {
-    "date": "09.11.2026",
-    "name": "Cooler Master V Platinum V2 1300W 80+ Platinum GEN 5.1 Full Modüler ATX 3.1 Güç Kaynağı",
-    "price": 21312,
-    "source": "otomatik",
-    "stock": "stokta",
-    "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/cooler-master-v-platinum-v2-1300w-80-platinum-gen51-fullmoduler-atx31-guc-kaynagi/"
-   },
    "psu750": {
-    "date": "09.11.2026",
+    "date": "07.12.2026",
     "name": "AIGO GP750 750W 80+Bronze Güç Kaynağı Kutusuz",
-    "price": 3170,
+    "price": 3233,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/aigo-gp750-750w-80bronze-guc-kaynagikutusuz/"
    },
    "ram128": {
-    "date": "09.11.2026",
+    "date": "07.12.2026",
     "name": "Crucial Pro 128GB (2x64) 5600MHz CL46 DDR5 Masaüstü Bilgisayar RAM",
-    "price": 108595,
+    "price": 110746,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/crucial-pro-128gb-2x64-5600mhz-cl46-ddr5-masaustu-bilgisayar-ram/"
    },
    "ram32": {
-    "date": "09.11.2026",
+    "date": "07.12.2026",
     "name": "CUSU DR360 RGB 32GB (2x16) 6000MHz CL38 DDR5 Masaüstü Bilgisayar RAM",
-    "price": 27149,
+    "price": 27686,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/cusu-rd360-rgb-32gb-2x16-6000mhz-cl38-ddr5-masaustu-bilgisayar-ram/"
    },
    "ram64": {
-    "date": "09.11.2026",
+    "date": "07.12.2026",
     "name": "TwinMOS VOLTX RGB 64GB (2x32) 6000Mhz CL36 DDR5 Masaüstü Bilgisayar RAM",
-    "price": 69084,
+    "price": 70452,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/twinmos-voltx-rgb-64gb-2x32-6000mhz-cl36-ddr5-masaustu-bilgisayar-ram/"
    },
    "ssd1": {
-    "date": "16.11.2026",
+    "date": "07.12.2026",
     "name": "MSI SPATIUM M450 1TB 3400-2400MB/s M.2 SSD",
-    "price": 8146,
+    "price": 8307,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
@@ -349,23 +327,14 @@
     "store": "Gaming.gen.tr",
     "url": "https://www.gaming.gen.tr/urun/569413/msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
    },
-   "gpu5080": {
-    "date": "16.11.2026",
-    "name": "ASUS PRIME GeForce RTX 5080 OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
-    "price": 154999,
-    "source": "otomatik",
-    "stock": "stokta",
-    "store": "Gaming.gen.tr",
-    "url": "https://www.gaming.gen.tr/urun/478061/asus-prime-geforce-rtx-5080-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
-   },
    "gpu5090": {
-    "date": "01.11.2026",
-    "name": "MSI GeForce RTX 5090 32G GAMING TRIO OC 32GB GDDR7 512 Bit DLSS 4 Ekran Kartı",
-    "price": 468899,
+    "date": "07.12.2026",
+    "name": "ASUS ROG Astral GeForce RTX 5090 Edition 20.Yıl 32GB GDDR7 512 Bit DLSS 4 Ekran Kartı",
+    "price": 949999,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gaming.gen.tr",
-    "url": "https://www.gaming.gen.tr/urun/569437/msi-geforce-rtx-5090-32g-gaming-trio-oc-32gb-gddr7-512-bit-dlss-4-ekran-karti/"
+    "url": "https://www.gaming.gen.tr/urun/939696/asus-rog-astral-geforce-rtx-5090-edition-20-yil-32gb-gddr7-512-bit-dlss-4-ekran-karti/"
    },
    "gpu9060": {
     "date": "23.11.2026",
@@ -402,6 +371,15 @@
     "stock": "stokta",
     "store": "Gaming.gen.tr",
     "url": "https://www.gaming.gen.tr/urun/867492/enermax-platimax-ii-1200df-1200w-80-platinum-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-eps1200p-npx-2-yil-birebir-degisim-garantili/"
+   },
+   "psu850": {
+    "date": "07.12.2026",
+    "name": "Endorfy Supremo FM6 850W 80+ Gold PCIe 5.1 Full Modüler ATX 3.1 Güç Kaynağı (EY7A012)",
+    "price": 4999,
+    "source": "otomatik",
+    "stock": "stokta",
+    "store": "Gaming.gen.tr",
+    "url": "https://www.gaming.gen.tr/urun/851228/endorfy-supremo-fm6-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-ey7a012/"
    },
    "ram128": {
     "date": "23.11.2026",
@@ -451,8 +429,8 @@
   }
  },
  "usdTry": {
-  "date": "30.11.2026",
+  "date": "07.12.2026",
   "source": "TCMB döviz satış",
-  "value": 50.8109
+  "value": 51.0205
  }
 }

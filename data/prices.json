@@ -57,7 +57,7 @@
   }
  },
  "meta": {
-  "updated": "2026-12-07T15:16Z"
+  "updated": "2026-12-14T20:51Z"
  },
  "openrouter": {
   "deepseek/deepseek-r1-0528": {
@@ -119,9 +119,8 @@
    "outputUsd": 0.13
   },
   "qwen/qwen3-235b-a22b-2507": {
-   "cachedUsd": 0.05,
-   "inputUsd": 0.14,
-   "outputUsd": 0.8
+   "inputUsd": 0.09,
+   "outputUsd": 0.55
   },
   "qwen/qwen3-30b-a3b-instruct-2507": {
    "cachedUsd": 0.1,
@@ -138,8 +137,8 @@
    "outputUsd": 1.0
   },
   "qwen/qwen3-coder-30b-a3b-instruct": {
-   "inputUsd": 0.07,
-   "outputUsd": 0.28
+   "inputUsd": 0.15,
+   "outputUsd": 0.6
   },
   "z-ai/glm-4.5-air": {
    "cachedUsd": 0.03,
@@ -254,13 +253,13 @@
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/msi-pro-b650m-e-am5-ddr5-micro-atx-anakart/"
    },
    "psu750": {
-    "date": "07.12.2026",
-    "name": "AIGO GP750 750W 80+Bronze Güç Kaynağı Kutusuz",
-    "price": 3233,
+    "date": "14.12.2026",
+    "name": "GO GAMER HS750G 750W 80+ Bronze Güç Kaynağı",
+    "price": 3199,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/aigo-gp750-750w-80bronze-guc-kaynagikutusuz/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/go-gamer-hs750g-750w-80-bronze-guc-kaynagi/"
    },
    "ram128": {
     "date": "07.12.2026",
@@ -319,13 +318,13 @@
     "url": "https://www.gaming.gen.tr/urun/736054/asus-dual-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/"
    },
    "gpu5070ti": {
-    "date": "23.11.2026",
-    "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
-    "price": 99999,
+    "date": "14.12.2026",
+    "name": "ASUS PRIME GeForce RTX 5070 Ti OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
+    "price": 114999,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gaming.gen.tr",
-    "url": "https://www.gaming.gen.tr/urun/569413/msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
+    "url": "https://www.gaming.gen.tr/urun/477982/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
    },
    "gpu5090": {
     "date": "07.12.2026",
@@ -429,8 +428,8 @@
   }
  },
  "usdTry": {
-  "date": "07.12.2026",
+  "date": "14.12.2026",
   "source": "TCMB döviz satış",
-  "value": 51.0205
+  "value": 51.2305
  }
 }

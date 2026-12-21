@@ -20,16 +20,6 @@
    "price": 76499,
    "url": "https://www.apple.com/tr/shop/buy-mac/mac-mini/m6-%C3%A7ip-12-%C3%A7ekirdekli-cpu-12-%C3%A7ekirdekli-gpu-24-gb-bellek-256gb-depolama"
   },
-  "macm6_32": {
-   "name": "Mac mini, M6 çip, 12 çekirdekli CPU, 12 çekirdekli GPU, 32 GB bellek, 256 GB depolama",
-   "price": 90499,
-   "url": "https://www.apple.com/tr/shop/buy-mac/mac-mini/m6-%C3%A7ip-12-%C3%A7ekirdekli-cpu-12-%C3%A7ekirdekli-gpu-32-gb-bellek-256gb-depolama"
-  },
-  "macmini64": {
-   "name": "Mac mini, M5 Pro çip, 15 çekirdekli CPU, 16 çekirdekli GPU, 64 GB bellek, 512 GB depolama",
-   "price": 189999,
-   "url": "https://www.apple.com/tr/shop/buy-mac/mac-mini/m5-pro-%C3%A7ip-15-%C3%A7ekirdekli-cpu-16-%C3%A7ekirdekli-gpu-64-gb-bellek-512gb-depolama"
-  },
   "macstudio128": {
    "name": "Mac Studio, M5 Max çip, 18 çekirdekli CPU, 40 çekirdekli GPU, 128 GB bellek, 1 TB depolama",
    "price": 377999,
@@ -57,7 +47,7 @@
   }
  },
  "meta": {
-  "updated": "2026-12-14T20:51Z"
+  "updated": "2026-12-21T11:49Z"
  },
  "openrouter": {
   "deepseek/deepseek-r1-0528": {
@@ -66,9 +56,9 @@
    "outputUsd": 2.15
   },
   "deepseek/deepseek-v3.2": {
-   "cachedUsd": 0.028,
-   "inputUsd": 0.28,
-   "outputUsd": 0.42
+   "cachedUsd": 0.13,
+   "inputUsd": 0.26,
+   "outputUsd": 0.38
   },
   "google/gemma-3-12b-it": {
    "inputUsd": 0.05,
@@ -110,8 +100,9 @@
    "outputUsd": 0.2
   },
   "openai/gpt-oss-120b": {
-   "inputUsd": 0.09,
-   "outputUsd": 0.36
+   "cachedUsd": 0.0185,
+   "inputUsd": 0.037,
+   "outputUsd": 0.17
   },
   "openai/gpt-oss-20b": {
    "cachedUsd": 0.03,
@@ -119,8 +110,9 @@
    "outputUsd": 0.13
   },
   "qwen/qwen3-235b-a22b-2507": {
-   "inputUsd": 0.09,
-   "outputUsd": 0.55
+   "cachedUsd": 0.05,
+   "inputUsd": 0.14,
+   "outputUsd": 0.8
   },
   "qwen/qwen3-30b-a3b-instruct-2507": {
    "cachedUsd": 0.1,
@@ -153,41 +145,32 @@
  },
  "stores": {
   "Gamegaraj": {
-   "cpu5500": {
-    "date": "07.12.2026",
-    "name": "AMD Ryzen 5 5500 3.6GHz - 4.2GHz 19MB AM4 65W Tray İşlemci",
-    "price": 5098,
-    "source": "otomatik",
-    "stock": "stokta",
-    "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/amd-ryzen-5-5500-36ghz-42ghz-19mb-am4-65w-tray/"
-   },
    "cpu7500f": {
-    "date": "07.12.2026",
-    "name": "AMD Ryzen 5 7500F  3.7GHz- 5.0GHz 32MB AM5 65W MPK İşlemci",
-    "price": 9342,
+    "date": "21.12.2026",
+    "name": "AMD Ryzen 5 7500F  3.7GHz- 5.0GHz 32MB AM5 65W Tray İşlemci",
+    "price": 8516,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/amd-ryzen-5-7500f-37ghz-50ghz-32mb-am5-65w-mpk/"
+    "url": "https://www.gamegaraj.com/bilgisayar-bilesenleri/amd-ryzen-5-7500f-37ghz-50ghz-32mb-am5-65w-tray/"
    },
    "gpu5060ti": {
-    "date": "07.12.2026",
-    "name": "Inno3D RTX5060Ti Twin X2 16GB GDDR7 128bit Ekran Kartı",
+    "date": "21.12.2026",
+    "name": "Palit RTX5060Ti 16GB OC White 128Bit GDDR7 Ekran Kartı",
     "price": 51220,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/inno3d-rtx5060ti-twin-x2-16gb-gddr7-128bit-ekran-karti/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5060ti-16gb-128bit-gddr7-beyaz-ekran-kart/"
    },
    "gpu5070": {
-    "date": "07.12.2026",
-    "name": "Palit RTX5070 INFINITY 3 12GB GDDR7 192bit Ekran Kartı",
-    "price": 56065,
+    "date": "21.12.2026",
+    "name": "ASUS DUAL RTX5070 O12G OC 12GB GDDR7 192Bit Ekran Kartı",
+    "price": 61799,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5070-infinity-3-12gb-gddr7-192bit-ekran-karti/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asus-dual-rtx5070-o12g-oc-12gb-gddr7-192bit-ekran-karti/"
    },
    "gpu5070ti": {
     "date": "07.12.2026",
@@ -198,23 +181,14 @@
     "store": "Gamegaraj",
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5070ti-gamingpro-s-16gb-gddr7-256bit-ekran-karti/"
    },
-   "gpu5080": {
-    "date": "07.12.2026",
-    "name": "Palit RTX5080 GAMINGPRO OC 16GB 256Bit GDDR7 Ekran Kartı",
-    "price": 112130,
-    "source": "otomatik",
-    "stock": "stokta",
-    "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5080-gamingpro-oc-16gb-256bit-gddr7-ekran-karti/"
-   },
    "gpu5090": {
-    "date": "07.12.2026",
-    "name": "Palit RTX5090 GAMEROCK OC 32GB GDDR7 512Bit Ekran Kartı",
-    "price": 470669,
+    "date": "21.12.2026",
+    "name": "Palit RTX5090 GAMEROCK 32GB 512Bit GDDR7 Ekran Kartı",
+    "price": 390885,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5090-gamerock-oc-32gb-gddr7-512bit-ekran-karti/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/palit-rtx5090-gamerock-32gb-512bit-gddr7/"
    },
    "gpu9060": {
     "date": "07.12.2026",
@@ -235,27 +209,27 @@
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/powercolor-reaper-rx9070xt-16g-a-16gb-256bit-gddr6-ekran-karti/"
    },
    "moboA520": {
-    "date": "07.12.2026",
-    "name": "Biostar A520MHP DDR4 4400MHz AM4 mATX Anakart",
-    "price": 2945,
+    "date": "21.12.2026",
+    "name": "ASUS Prime A520M-K AMD AM4 DDR4 Micro ATX Anakart",
+    "price": 3349,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/biostar-a520mhp-ddr4-4400mhz-am4-matx-anakart/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asus-prime-a520m-k-amd-am4-ddr4-micro-atx-anakart/"
    },
    "moboB650": {
-    "date": "07.12.2026",
-    "name": "MSI PRO B650M-E AM5 DDR5 Micro ATX Anakart",
-    "price": 6180,
+    "date": "21.12.2026",
+    "name": "ASUS PRIME B650M-R AM5 DDR5 Micro ATX Anakart",
+    "price": 6479,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/msi-pro-b650m-e-am5-ddr5-micro-atx-anakart/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asus-prime-b650m-r-am5-ddr5-micro-atx-anakart/"
    },
    "psu750": {
-    "date": "14.12.2026",
+    "date": "21.12.2026",
     "name": "GO GAMER HS750G 750W 80+ Bronze Güç Kaynağı",
-    "price": 3199,
+    "price": 2299,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
@@ -289,13 +263,22 @@
     "url": "https://www.gamegaraj.com/bilgisayar-parcalari/twinmos-voltx-rgb-64gb-2x32-6000mhz-cl36-ddr5-masaustu-bilgisayar-ram/"
    },
    "ssd1": {
-    "date": "07.12.2026",
-    "name": "MSI SPATIUM M450 1TB 3400-2400MB/s M.2 SSD",
-    "price": 8307,
+    "date": "21.12.2026",
+    "name": "Kingston NV3 1TB 6000-4000MB/s M.2 SSD SNV3S/1000G",
+    "price": 8699,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gamegaraj",
-    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/msi-spatium-m450-1tb-3400-2400mbs-m2-ssd/"
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/kingston-nv3-1tb-6000-4000mbs-m2-ssd-snv3s1000g/"
+   },
+   "ssd2": {
+    "date": "21.12.2026",
+    "name": "Patriot P410 2TB 5000/4500MBs M.2 SSD",
+    "price": 16614,
+    "source": "otomatik",
+    "stock": "stokta",
+    "store": "Gamegaraj",
+    "url": "https://www.gamegaraj.com/bilgisayar-parcalari/patriot-p410-2tb-5000-4500mbs-m2-ssd/"
    }
   },
   "Gaming.gen.tr": {
@@ -325,15 +308,6 @@
     "stock": "stokta",
     "store": "Gaming.gen.tr",
     "url": "https://www.gaming.gen.tr/urun/477982/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
-   },
-   "gpu5090": {
-    "date": "07.12.2026",
-    "name": "ASUS ROG Astral GeForce RTX 5090 Edition 20.Yıl 32GB GDDR7 512 Bit DLSS 4 Ekran Kartı",
-    "price": 949999,
-    "source": "otomatik",
-    "stock": "stokta",
-    "store": "Gaming.gen.tr",
-    "url": "https://www.gaming.gen.tr/urun/939696/asus-rog-astral-geforce-rtx-5090-edition-20-yil-32gb-gddr7-512-bit-dlss-4-ekran-karti/"
    },
    "gpu9060": {
     "date": "23.11.2026",
@@ -408,13 +382,13 @@
     "url": "https://www.gaming.gen.tr/urun/914984/klevv-cras-v-rgb-64gb-2x32gb-6000mhz-cl30-intel-xmp-3-0-amd-expo-ddr5-brilliant-white-ram-kd5bgua80-60a300j-2-yil-birebir-degisim-garantili/"
    },
    "ssd1": {
-    "date": "30.11.2026",
-    "name": "Lexar LNM610 PRO 1TB NVMe PCIe Gen3 x4 Okuma 3300MB – Yazma 2600MB M.2 SSD (LNM610P001T-RNNNG)",
-    "price": 8181,
+    "date": "21.12.2026",
+    "name": "Corsair MP600 Core XT 1TB NVMe 1.4 PCIe Gen4 x4 Okuma 5000MB – Yazma 4400MB M.2 SSD (CSSD-F1000GBMP600CXTR2)",
+    "price": 8299,
     "source": "otomatik",
     "stock": "stokta",
     "store": "Gaming.gen.tr",
-    "url": "https://www.gaming.gen.tr/urun/479124/lexar-lnm610-pro-1tb-nvme-pcie-gen3-x4-okuma-3300mb-yazma-2600mb-m-2-ssd-lnm610p001t-rnnng/"
+    "url": "https://www.gaming.gen.tr/urun/729793/corsair-mp600-core-xt-1tb-nvme-1-4-pcie-gen4-x4-okuma-5000mb-yazma-4400mb-m-2-ssd-cssd-f1000gbmp600cxtr2/"
    },
    "ssd2": {
     "date": "01.11.2026",
